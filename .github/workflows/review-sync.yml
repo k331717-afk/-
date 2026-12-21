@@ -32,7 +32,7 @@ jobs:
       REVIEW_NOTION_TOKEN: ${{ secrets.REVIEW_NOTION_TOKEN }}
       IMWEB_REVIEW_ACCESS_TOKEN: ${{ secrets.IMWEB_REVIEW_ACCESS_TOKEN }}
       IMWEB_REVIEW_SITE_CODE: ${{ secrets.IMWEB_REVIEW_SITE_CODE }}
-      REVIEW_SYNC_MODE: ${{ github.event.inputs.mode || 'sync' }}
+      REVIEW_SYNC_MODE: ${{ github.event.inputs.mode || 'text-only' }}
       REVIEW_STATE_GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       NOTION_REVIEW_DATABASE_ID: e7caefbd-53c1-428a-bf90-c8ef399d77d2
       IMWEB_REVIEW_PAGE_SIZE: "100"
